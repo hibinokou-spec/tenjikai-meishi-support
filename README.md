@@ -1,6 +1,6 @@
-# 展示会名刺 / Boothcard — Support Site
+# 展示会名刺（Tenjikai Meishi） — Support Site
 
-Static support site and privacy policy for the iOS app **展示会名刺 (Boothcard)**, served via GitHub Pages.
+Static support site and privacy policy for the iOS app **展示会名刺（Tenjikai Meishi）**, served via GitHub Pages.
 
 | | 日本語 | English |
 |---|---|---|
@@ -20,7 +20,7 @@ privacy.html          旧URL。/privacy/ へのリダイレクトのみ（ASC �
 assets/style.css      共通スタイル
 ```
 
-Content reflects app version 1.2.0. Prices are deliberately not stated on the site
+Content reflects app version 1.3.1. Prices are deliberately not stated on the site
 (they differ by storefront).
 
 Contact: contact@kou-works.jp
