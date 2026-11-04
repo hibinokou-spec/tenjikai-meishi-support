@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>展示会名刺（Tenjikai Meishi） — Support</title>
-<meta name="description" content="Support page for 展示会名刺（Tenjikai Meishi）, an iOS app (screens in Japanese only) that scans business cards, extracts the details with on-device OCR, organizes them into folders, and exports them as CSV. Card data is stored on your device.">
+<title>Boothcard — Support</title>
+<meta name="description" content="Support page for Boothcard, an iOS app (screens in Japanese only) that scans business cards, extracts the details with on-device OCR, organizes them into folders, and exports them as CSV. Card data is stored on your device.">
 <link rel="canonical" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/en/">
 <link rel="alternate" hreflang="ja" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/">
 <link rel="alternate" hreflang="en" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/en/">
@@ -14,7 +14,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="logo"><span class="mark"><i></i><i></i><i></i></span>展示会名刺（Tenjikai Meishi）</div>
+    <div class="logo"><span class="mark"><i></i><i></i><i></i></span>Boothcard</div>
     <div class="tagline">Scan business cards, sort them, export them as CSV</div>
     <div class="lang">
       <a href="../">日本語</a>
@@ -22,58 +22,66 @@
     </div>
   </header>
 
-  <p><strong>The app's screens are in Japanese only.</strong></p>
+  <p><strong>The app is available in English and Japanese.</strong> If your device language isn't Japanese, the app appears in English. In Japanese the app is called 展示会名刺.</p>
 
-  <h2>What is 展示会名刺（Tenjikai Meishi）</h2>
-  <p>展示会名刺（Tenjikai Meishi） is an iPhone app for the business cards you collect at trade shows and events. Snap a card with the camera and <strong>on-device OCR reads the name, company, and other details into the right fields</strong>. Sort cards into folders, mark how important each contact is, and export everything as CSV for Excel or your CRM.</p>
+  <h2>What is Boothcard</h2>
+  <p>Boothcard is an iPhone app for the business cards you collect at trade shows and events. Snap a card with the camera and <strong>on-device OCR reads the name, company, and other details into the right fields</strong>. Sort cards into folders, mark how important each contact is, and export everything as CSV for Excel or your CRM.</p>
   <p><strong>Card images and the text read from them are stored on your device, and OCR runs on the device too.</strong> When you use voice input, audio may be sent to Apple's servers for recognition. See the <a href="privacy/">Privacy Policy</a> for details.</p>
   <p><a class="store" href="https://apps.apple.com/app/id6758286019">View on the App Store</a></p>
 
   <h2>Key Features</h2>
   <div class="grid">
     <div class="card"><h3>Shoot and auto-crop</h3>Take a photo or pick one from your photo library — the card is detected and cropped automatically.</div>
-    <div class="card"><h3>OCR autofill</h3>Name（氏名）, company（会社名）, department（部署）, job title（役職）, phone（電話番号）, email（メール）, postal code（郵便番号）, and address（住所） are read and filled into their own fields.</div>
-    <div class="card"><h3>Voice input</h3>Every field on the edit screen（編集） (all 9, including postal code) accepts voice input, so you can capture details with your hands full on the show floor.</div>
-    <div class="card"><h3>Folders and priority</h3>Group cards by event with folders（フォルダ） and set a priority（重要度） of High / Medium / Low（高／中／低） to filter later.</div>
+    <div class="card"><h3>OCR autofill</h3>Name, company, department, title, phone, email, postal code, and address are read and filled into their own fields. Scanning is designed for Japanese business cards, so cards written only in English may need more corrections.</div>
+    <div class="card"><h3>Voice input</h3>Every field on the Edit screen (all 9, including postal code) accepts voice input in English or Japanese. Touch and hold the mic button to switch languages. The Email field always uses English.</div>
+    <div class="card"><h3>Folders and importance</h3>Group cards by event with folders and set an importance of High / Medium / Low to filter later.</div>
     <div class="card"><h3>List or grid</h3>Switch the card list between list and grid view with a single tap.</div>
-    <div class="card"><h3>Back side too</h3>Save an image of the back of the card alongside the front with Add Back Side（裏面を追加）.</div>
-    <div class="card"><h3>CSV export（CSV出力）</h3>Exported in Shift_JIS so the file opens cleanly in Excel, including on Japanese systems.</div>
+    <div class="card"><h3>Back side too</h3>Save an image of the back of the card alongside the front with Add Back.</div>
+    <div class="card"><h3>Export CSV</h3>Exported in Shift_JIS for Excel. Headers and importance values follow the screen language. The app warns you when characters would become “?” in the file.</div>
     <div class="card"><h3>Card data stays on your device</h3>OCR runs on your iPhone, and card images and the text read from them are stored on the device. Voice input may use server-based recognition.</div>
   </div>
+
+  <h2>New in v1.3.2</h2>
+  <ul>
+    <li>The app is available in English</li>
+    <li>Voice input supports English and Japanese</li>
+    <li>CSV headers and importance values follow the screen language</li>
+    <li>A warning appears when characters would become “?” in the CSV</li>
+  </ul>
 
   <h2>New in v1.3.0 and later</h2>
   <ul>
     <li>Reads vertically written cards (iOS 26 or later)</li>
     <li>Saves the postal code as its own field, separate from the address</li>
     <li>Adds a postal code column to the CSV (right before the address column; encoded in Shift_JIS)</li>
-    <li>Fax numbers and any phone numbers after the first go in the Memo（メモ） field</li>
+    <li>Fax numbers and any phone numbers after the first go in the Memo field</li>
   </ul>
 
   <h2>How to Use</h2>
   <ol class="steps">
     <li>Launch the app. A short introduction appears the first time.</li>
-    <li>Take a photo of the card with Take Photo（カメラで撮影）— the app asks for camera access the first time — or import an image with Select from Photos（写真から選択）.</li>
+    <li>Take a photo of the card with Take Photo — the app asks for camera access the first time — or import an image with Choose from Photos.</li>
     <li>The card is cropped automatically and the text OCR found is placed into the fields.</li>
-    <li>Check and correct the details. Use Add Back Side（裏面を追加） if you want a photo of the back too.</li>
-    <li>Save the card. If you have folders, you can choose one. Voice input and priority（重要度） are available on the edit screen（編集） after saving. You can filter by folder and priority later.</li>
-    <li>Use CSV export（CSV出力） whenever you need it, and import that file into Excel or your CRM.</li>
+    <li>Check and correct the details. Use Add Back if you want a photo of the back too.</li>
+    <li>Save the card. If you have folders, you can choose one. Voice input and importance are available on the Edit screen after saving. You can filter by folder and importance later.</li>
+    <li>Use Export CSV whenever you need it, and import that file into Excel or your CRM.</li>
   </ol>
 
-  <h2>Free（無料） and Premium（プレミアム）</h2>
+  <h2>Free and Premium</h2>
   <div class="table-scroll">
   <table>
-    <tr><th>Feature</th><th class="c"><span class="pill free">Free（無料）</span></th><th class="c"><span class="pill pro">Premium（プレミアム）</span></th></tr>
+    <tr><th>Feature</th><th class="c"><span class="pill free">Free</span></th><th class="c"><span class="pill pro">Premium</span></th></tr>
     <tr><td>Cards you can save</td><td class="c">30 in total</td><td class="c">Unlimited</td></tr>
     <tr><td>Importing from the photo library</td><td class="c">One at a time</td><td class="c">Up to 20 at once</td></tr>
     <tr><td>Camera capture and auto-crop</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>OCR autofill</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Voice input</td><td class="c">Yes</td><td class="c">Yes</td></tr>
-    <tr><td>Folders and priority</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+    <tr><td>Folders and importance</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Back-side images</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>CSV export</td><td class="c">Yes</td><td class="c">Yes</td></tr>
   </table>
   </div>
-  <p>Premium（プレミアム） is a one-time purchase — buy it once and there is nothing further to pay. The price is shown in the app and on the App Store purchase sheet, and varies by country or region. On a new device, use 「購入を復元」 (Restore Purchases) to bring Premium with you.</p>
+  <p>Premium is a one-time purchase — buy it once and there is nothing further to pay. The price is shown in the app and on the App Store purchase sheet, and varies by country or region. On a new device, use Restore Purchase to bring Premium with you.</p>
 
   <h2>FAQ</h2>
 
@@ -85,28 +93,28 @@
     <li>Wait for focus before taking the shot.</li>
     <li>Place the card against a background it contrasts with, such as a dark desk.</li>
   </ul>
-  <p>Heavily designed cards and large logos can push text into the wrong field. Review the details before saving and fix anything that's off by keyboard. After saving, voice input is also available on the edit screen（編集）.</p>
+  <p>Heavily designed cards and large logos can push text into the wrong field. Review the details before saving and fix anything that's off by keyboard. After saving, voice input is also available on the Edit screen.</p>
 
   <h3>How many cards can I save for free?</h3>
-  <p>The free version saves up to <strong>30 cards in total</strong> — it is a lifetime limit, not a daily one that resets. Importing from your photo library is also one image at a time. Premium removes the limit and lets you import up to 20 images at once with Bulk Import（まとめて取り込む）.</p>
+  <p>The free version saves up to <strong>30 cards in total</strong> — it is a lifetime limit, not a daily one that resets. Importing from your photo library is also one image at a time. Premium removes the limit and lets you import up to 20 images at once with Import Multiple.</p>
 
   <h3>Can I back up my data?</h3>
   <p>Yes — export to CSV and you have a file you can email to yourself or keep in Files or a cloud storage service. Note that the CSV contains the text details only, not the card images.</p>
 
   <h3>Can I move my data to a new iPhone?</h3>
-  <p>Restoring the new device from an iCloud backup brings the app's data with it, so create an iCloud backup before you switch. For Premium, sign in with the same Apple Account and use 「購入を復元」 (Restore Purchases).</p>
+  <p>Restoring the new device from an iCloud backup brings the app's data with it, so create an iCloud backup before you switch. For Premium, sign in with the same Apple Account and use Restore Purchase.</p>
 
   <h3>My Premium purchase isn't showing up.</h3>
-  <p>Make sure you're signed in with the same Apple Account you bought it with, then open the screen from the PRO button at the top left of the card list and tap 「購入を復元」 (Restore Purchases). If that doesn't help, email us at the address below.</p>
+  <p>Make sure you're signed in with the same Apple Account you bought it with, then open the screen from the PRO button at the top left of the card list and tap Restore Purchase. If that doesn't help, email us at the address below.</p>
 
   <h3>The CSV looks garbled in Excel.</h3>
-  <p>The CSV is written in Shift_JIS so that Excel opens it correctly with Japanese text. If you see garbled characters, instead of double-clicking the file, import it from Excel's Data tab as a text file and set the encoding to Shift_JIS (Japanese).</p>
+  <p>The CSV is written in Shift_JIS so that Excel opens it correctly with Japanese text. Characters that Shift_JIS can't represent become “?” in the file, and the app warns you before you export. If you see garbled characters, instead of double-clicking the file, import it from Excel's Data tab as a text file and set the encoding to Shift_JIS (Japanese).</p>
 
   <h3>I haven't granted photo library access — can I still import from photos?</h3>
   <p>Yes. Importing uses the iOS photo picker, which doesn't require access to your whole photo library. Only the images you pick are handed to the app.</p>
 
   <h3>Voice input isn't working.</h3>
-  <p>Voice input needs permission for the microphone and for speech recognition. Open iOS Settings, find 展示会名刺, and check that both are allowed.</p>
+  <p>Voice input needs permission for the microphone and for speech recognition. Open iOS Settings, find Boothcard, and check that both are allowed.</p>
 
   <h2>Contact</h2>
   <div class="card">
@@ -116,7 +124,7 @@
   <p><a href="privacy/">Privacy Policy →</a></p>
 
   <footer>
-    展示会名刺（Tenjikai Meishi） · kouworks · <a href="https://kou-works.jp/">kou-works.jp</a> · <a href="mailto:contact@kou-works.jp">contact@kou-works.jp</a>
+    Boothcard · kouworks · <a href="https://kou-works.jp/">kou-works.jp</a> · <a href="mailto:contact@kou-works.jp">contact@kou-works.jp</a>
   </footer>
 </div>
 </body>
