@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boothcard — Support</title>
-<meta name="description" content="Support page for Boothcard, an iOS app that scans business cards, extracts the details with on-device OCR, organizes them into folders, and exports them as CSV. Card data is stored on your device.">
+<meta name="description" content="Support page for Boothcard, an iOS app that scans business cards, extracts the details with on-device OCR, organizes them into folders, and exports them as CSV or Excel. Card data is stored on your device.">
 <link rel="canonical" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/en/">
 <link rel="alternate" hreflang="ja" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/">
 <link rel="alternate" hreflang="en" href="https://hibinokou-spec.github.io/tenjikai-meishi-support/en/">
@@ -37,9 +37,18 @@
     <div class="card"><h3>Folders and importance</h3>Group cards by event with folders and set an importance of High / Medium / Low to filter later.</div>
     <div class="card"><h3>List or grid</h3>Switch the card list between list and grid view with a single tap.</div>
     <div class="card"><h3>Back side too</h3>Save an image of the back of the card alongside the front with Add Back.</div>
+    <div class="card"><h3>Memo photos</h3>Add up to 5 photos to each card. Keep sketches and handwritten notes from your conversations by scanning them as documents (perspective is corrected automatically) or choosing them from Photos.</div>
+    <div class="card"><h3>Export to Excel (Premium)</h3>Export an Excel (.xlsx) file with memo photos in cells next to each card's details. You can include the card images (front and back) too. The app shows the estimated file size before you export.</div>
     <div class="card"><h3>Export CSV</h3>Exported in Shift_JIS for Excel. Headers and importance values follow the screen language. The app warns you when characters would become “?” in the file.</div>
     <div class="card"><h3>Card data stays on your device</h3>OCR runs on your iPhone, and card images and the text read from them are stored on the device. Voice input may use server-based recognition.</div>
   </div>
+
+  <h2>New in v1.4.0</h2>
+  <ul>
+    <li>Add up to 5 memo photos to each card (scan as documents or choose from Photos)</li>
+    <li>Export to Excel (.xlsx) with card details and photos side by side (Premium)</li>
+    <li>Dates in CSV and Excel files use the Gregorian calendar regardless of your device settings</li>
+  </ul>
 
   <h2>New in v1.3.2</h2>
   <ul>
@@ -78,7 +87,9 @@
     <tr><td>Voice input</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Folders and importance</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Back-side images</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+    <tr><td>Memo photos</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>CSV export</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+    <tr><td>Excel export with photos</td><td class="c">—</td><td class="c">Yes</td></tr>
   </table>
   </div>
   <p>Premium is a one-time purchase — buy it once and there is nothing further to pay. The price is shown in the app and on the App Store purchase sheet, and varies by country or region. On a new device, use Restore Purchase to bring Premium with you.</p>
@@ -99,7 +110,7 @@
   <p>The free version saves up to <strong>30 cards in total</strong> — it is a lifetime limit, not a daily one that resets. Importing from your photo library is also one image at a time. Premium removes the limit and lets you import up to 20 images at once with Import Multiple.</p>
 
   <h3>Can I back up my data?</h3>
-  <p>Yes — export to CSV and you have a file you can email to yourself or keep in Files or a cloud storage service. Note that the CSV contains the text details only, not the card images.</p>
+  <p>Yes — export to CSV and you have a file you can email to yourself or keep in Files or a cloud storage service. Note that the CSV contains the text details only, not the card images. With Premium, Excel (.xlsx) export can include memo photos and card images in the file.</p>
 
   <h3>Can I move my data to a new iPhone?</h3>
   <p>Restoring the new device from an iCloud backup brings the app's data with it, so create an iCloud backup before you switch. For Premium, sign in with the same Apple Account and use Restore Purchase.</p>
@@ -109,6 +120,14 @@
 
   <h3>The CSV looks garbled in Excel.</h3>
   <p>The CSV is written in Shift_JIS so that Excel opens it correctly with Japanese text. Characters that Shift_JIS can't represent become “?” in the file, and the app warns you before you export. If you see garbled characters, instead of double-clicking the file, import it from Excel's Data tab as a text file and set the encoding to Shift_JIS (Japanese).</p>
+
+  <h3>Images in the exported Excel file aren't where they should be.</h3>
+  <p>Excel (.xlsx) export (Premium) places memo photos and card images in cells. How they look depends on the app you open the file in:</p>
+  <ul>
+    <li>Images may be out of place in the iPhone preview. They show correctly in Excel and Numbers.</li>
+    <li>When you sort in Numbers, images don't move with their rows, so photos appear next to the wrong card. Use Excel to sort.</li>
+    <li>Large files may not open in Google Sheets. If that happens, open the file in Excel or Numbers.</li>
+  </ul>
 
   <h3>I haven't granted photo library access — can I still import from photos?</h3>
   <p>Yes. Importing uses the iOS photo picker, which doesn't require access to your whole photo library. Only the images you pick are handed to the app.</p>
