@@ -33,15 +33,21 @@
   <div class="grid">
     <div class="card"><h3>Shoot and auto-crop</h3>Take a photo or pick one from your photo library — the card is detected and cropped automatically.</div>
     <div class="card"><h3>OCR autofill</h3>Name, company, department, title, phone, email, postal code, and address are read and filled into their own fields. Scanning is designed for Japanese business cards, so cards written only in English may need more corrections.</div>
-    <div class="card"><h3>Voice input</h3>Every field on the Edit screen (all 9, including postal code) accepts voice input in English or Japanese. Touch and hold the mic button to switch languages. The Email field always uses English.</div>
+    <div class="card"><h3>Voice input</h3>Every field on the Edit screen (all 9, including postal code) accepts voice input in English or Japanese. Touch and hold the mic button to switch languages. The Email field always uses English.<br>Words that are hard to get right by voice, such as company or product names, can be added to the voice input dictionary (see “Voice input dictionary” below).</div>
     <div class="card"><h3>Folders and importance</h3>Group cards by event with folders and set an importance of High / Medium / Low to filter later.</div>
-    <div class="card"><h3>List or grid</h3>Switch the card list between list and grid view with a single tap.</div>
+    <div class="card"><h3>List or grid</h3>Switch the card list between list and grid view from the “…” menu at the top right.</div>
     <div class="card"><h3>Back side too</h3>Save an image of the back of the card alongside the front with Add Back.</div>
     <div class="card"><h3>Memo photos</h3>Add up to 5 photos to each card. Keep sketches and handwritten notes from your conversations by scanning them as documents (perspective is corrected automatically) or choosing them from Photos.</div>
     <div class="card"><h3>Export to Excel (Premium)</h3>Export an Excel (.xlsx) file with memo photos in cells next to each card's details. You can include the card images (front and back) too. The app shows the estimated file size before you export.</div>
     <div class="card"><h3>Export CSV</h3>Exported in Shift_JIS for Excel. Headers and importance values follow the screen language. The app warns you when characters would become “?” in the file.</div>
     <div class="card"><h3>Card data stays on your device</h3>OCR runs on your iPhone, and card images and the text read from them are stored on the device. Voice input may use server-based recognition.</div>
   </div>
+
+  <h2>New in v1.4.1</h2>
+  <ul>
+    <li>Voice input dictionary. Register a reading and how it should be written, and voice input replaces the reading with your spelling (Free: up to 10 words, Premium: unlimited)</li>
+    <li>A new “…” menu at the top right of the card list, with the voice input dictionary and the list/grid switch</li>
+  </ul>
 
   <h2>New in v1.4.0</h2>
   <ul>
@@ -85,6 +91,7 @@
     <tr><td>Camera capture and auto-crop</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>OCR autofill</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Voice input</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+    <tr><td>Voice input dictionary</td><td class="c">Up to 10 words</td><td class="c">Unlimited</td></tr>
     <tr><td>Folders and importance</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Back-side images</td><td class="c">Yes</td><td class="c">Yes</td></tr>
     <tr><td>Memo photos</td><td class="c">Yes</td><td class="c">Yes</td></tr>
@@ -131,6 +138,16 @@
 
   <h3>I haven't granted photo library access — can I still import from photos?</h3>
   <p>Yes. Importing uses the iOS photo picker, which doesn't require access to your whole photo library. Only the images you pick are handed to the app.</p>
+
+  <h3>Voice input gets company names or technical terms wrong.</h3>
+  <p>Add them to the voice input dictionary: register the text that voice input recognizes (the reading) and how you want it written. For example, if voice input returns “boot card” and you register it with “Boothcard”, you get “Boothcard” instead. The dictionary works for voice input in every field, including Email. It doesn't change text read from cards (OCR) or typed with the keyboard.</p>
+  <ul>
+    <li>Open the dictionary from the “…” menu at the top right of the card list, from the Voice Input Dictionary row at the bottom of the Edit screen, or by touching and holding the mic button.</li>
+    <li>Right after voice input, tap Add to Dictionary to open a new entry with the recognized text already in the reading. Just enter how it should be written. You can also fill in the reading by voice with the mic next to it.</li>
+    <li>Hiragana and katakana, long vowel marks, full-width and half-width characters, upper and lower case, and spaces are treated as the same. When readings overlap, the longer one wins.</li>
+    <li>If voice input returns the word in kanji or other text instead of the reading, register the recognized text exactly as it appears.</li>
+    <li>Free lets you register up to 10 words; Premium is unlimited. The dictionary is stored on your device.</li>
+  </ul>
 
   <h3>Voice input isn't working.</h3>
   <p>Voice input needs permission for the microphone and for speech recognition. Open iOS Settings, find Boothcard, and check that both are allowed.</p>
